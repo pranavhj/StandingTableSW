@@ -1,0 +1,9 @@
+upperLimit:49252
+lowerLimit:-8773
+up:17603
+down:20688
+work:-4342
+ eat:-7846
+LOWERLIMIT:-3397
+eat:1607
+EAT:1607
